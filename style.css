@@ -1,0 +1,126 @@
+.header {
+  display: flex;
+  flex-direction: column;  /* Change to column layout */
+  align-items: center;
+  justify-content: center;
+  gap: 7px;  /* Reduced gap for better spacing */
+  margin-bottom: 20px;
+}
+
+.title-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.game-logo {
+  width: 70px; /* Increased from 10px to 50px */
+  height: auto;
+  object-fit: contain; /* This ensures the image maintains its aspect ratio */
+  margin: 5px 0;
+}   
+
+h1 {
+  font-size: 2.5em;
+  margin: 0;
+  color: #333;
+  font-weight: bold;
+}
+
+
+body{
+    text-align: center;
+    margin-top: 20px;
+    color: #333;
+    background-color: bisque;
+}
+
+.container{
+    height:65vh;  /* Slightly reduced height to accommodate status move */
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+
+.game{
+    height: 50vmin;  /* Reduced from 60vmin */
+    width: 50vmin;   /* Reduced from 60vmin */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5vmin;
+    justify-content: center;
+    align-items: center;
+}
+#status {
+    font-size: 1.5rem;
+    margin-top: 10px;  /* Add some vertical margin */
+    font-weight: 500;
+    color: #444;
+    padding: 5px 10px;
+}
+.box{
+    height: 15vmin;  /* Reduced from 18vmin */
+    width: 15vmin;   /* Reduced from 18vmin */
+    border:none;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 0 0 1rem rgba(0,0,0,0.4);
+    font-size: 8vmin;
+    color: red;
+    border-radius: 4px;
+    transition: background-color 0.2s ;
+    cursor: pointer;
+    &:hover{
+        background-color: rgba(255, 0, 0, 0.1);
+    }
+}
+
+#reset{
+    color:white;
+    background-color: black;
+    border-radius: 4px;
+    padding: 0.5em 1em;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+#newGame{
+    border-radius: 4px;
+    padding: 0.5em 1em;
+    font-size: 1em;
+    cursor: pointer;
+}
+
+.msg-container{
+    height: 100vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+#msg{
+    font-size: 5vmin;
+}
+.hide{
+    display: none;
+}
+
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.poppins-light {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
